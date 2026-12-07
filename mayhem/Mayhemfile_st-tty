@@ -1,0 +1,10 @@
+project: savantenvs/st
+target: st-tty
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/st-tty/testsuite
+
+cmds:
+  - cmd: /mayhem/st_tty_fuzzer
+    libfuzzer: true
+    timeout: 10
